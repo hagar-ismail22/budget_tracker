@@ -1,0 +1,40 @@
+name: frontend
+description: "A Flutter project for authentication with image upload."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+  # Networking & Cookies
+  dio: ^5.4.0
+  dio_cookie_manager: ^3.1.0
+  cookie_jar: ^4.0.8
+
+  # Image picking & file handling
+  image_picker: ^1.0.5
+  path_provider: ^2.1.1
+
+  # Environment variables
+  flutter_dotenv: ^5.1.0
+  shared_preferences: ^2.2.2   # أضف هذا السطر
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # إضافة ملف البيئة كأصل (asset) ليتمكن flutter_dotenv من قراءته
+  assets:
+    - .env
